@@ -1,5 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="<style>
+#home, #japan {
+  background-size: cover;
+  color: #fff;
+}
+#home {
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("assets/images/home-bg.jpg");
+  background-position: center 60%;
+}
+#japan {
+  background-image: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("assets/images/japan-bg.jpg");
+  background-position: center 70%;
+}
+#home :is(h1, p), #japan :is(h2, h3, p) {
+  color: #fff;
+}
+</style>
+   
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
