@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yogesh Dahal | CAD Engineer and Web Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">Yogesh Dahal</a>
+  <button id="lang" type="button">日本語</button>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#about" data-ja="経歴">About</a><a href="#skills" data-ja="スキル">Skills</a><a href="#projects" data-ja="制作実績">Projects</a><a href="#contact" data-ja="お問い合わせ">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <svg class="plan" viewBox="0 0 300 220" aria-hidden="true">
+    <path pathLength="1" d="M20 20H280V200H20Z M20 110H130V20 M130 110V140 M130 175V200 M200 200V120H280 M130 140A35 35 0 0 1 165 175H130 M20 8H280 M20 3V13 M280 3V13"/>
+  </svg>
+  <img class="me" src="profile.jpg" alt="Yogesh Dahal" onerror="this.remove()">
+  <h1 data-ja="CADエンジニア・Web開発者">CAD engineer and web developer</h1>
+  <p data-ja="日本でCADとITを学びました。アイデアを正確な図面と使えるWebサイトにします。">Trained in CAD and IT in Japan. I turn ideas into accurate drawings and working websites.</p>
+  <a class="btn" href="Yogesh_Dahal_CV.pdf" download data-ja="履歴書をダウンロード">Download CV</a>
+  <a class="btn outline" href="#contact" data-ja="連絡する">Contact me</a>
+</section>
+
+<main>
+<section id="about">
+  <h2 data-ja="学歴">Education</h2>
+  <dl>
+    <dt>2024–2026</dt><dd data-ja="専門学校 CAD・IT（日本）">Senmon gakko, CAD and IT (Japan)</dd>
+    <dt>2022–2024</dt><dd data-ja="日本語学校">Japanese language school</dd>
+    <dt>Earlier</dt><dd data-ja="高等学校（+2）理系">Higher secondary (+2), Science</dd>
+  </dl>
+</section>
+
+<div class="japan" role="img" aria-label="Japan"></div>
+
+<section id="skills">
+  <h2 data-ja="スキル">Skills</h2>
+  <div class="grid">
+    <div><h3>CAD</h3><p>AutoCAD, JW CAD</p><details><summary data-ja="設計図を見る">View my designs</summary><a href="cad1.jpg" target="_blank"><img src="cad1.jpg" alt="CAD design 1" onerror="this.parentNode.remove()"></a><a href="cad2.jpg" target="_blank"><img src="cad2.jpg" alt="CAD design 2" onerror="this.parentNode.remove()"></a><a href="cad3.jpg" target="_blank"><img src="cad3.jpg" alt="CAD design 3" onerror="this.parentNode.remove()"></a><a href="cad4.jpg" target="_blank"><img src="cad4.jpg" alt="CAD design 4" onerror="this.parentNode.remove()"></a><a href="cad5.jpg" target="_blank"><img src="cad5.jpg" alt="CAD design 5" onerror="this.parentNode.remove()"></a><a href="cad6.jpg" target="_blank"><img src="cad6.jpg" alt="CAD design 6" onerror="this.parentNode.remove()"></a></details></div>
+    <div><h3>Web and programming</h3><p>HTML, CSS, JavaScript, Python, C++, Java, basic PHP, GitHub</p></div>
+    <div><h3>Office and languages</h3><p>Word, Excel. Nepali, Japanese (preparing for JLPT N2), English, Hindi</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 data-ja="制作実績">Projects</h2>
+  <!-- Replace these with your real work and screenshots -->
+  <div class="grid">
+    <article><img class="shot" src="project1.jpg" alt="Project 1" onerror="this.remove()"><h3>CAD drawing</h3><p>Describe the drawing, the software and your role.</p></article>
+    <article><img class="shot" src="project2.jpg" alt="Project 2" onerror="this.remove()"><h3>Portfolio website</h3><p>This site, built with HTML, CSS and JavaScript.</p></article>
+    <article><img class="shot" src="project3.jpg" alt="Project 3" onerror="this.remove()"><h3>Your next project</h3><p>Describe what it does and add a link.</p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 data-ja="お問い合わせ">Contact</h2>
+  <!-- Create a free form at formspree.io and paste your form ID below -->
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Name <input name="name" required></label>
+    <label>Email <input type="email" name="email" required></label>
+    <label>Message <textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" data-ja="送信する">Send message</button>
+  </form>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Yogesh Dahal</footer>
+<script src="script.js"></script>
+</body>
+</html>
