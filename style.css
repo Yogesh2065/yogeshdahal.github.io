@@ -1,4 +1,4 @@
-:root{--navy:#10294a;--blue:#1f66c1;--bg:#f6f8fb;--card:#fff;--text:#1c2533;--line:#d8e0ea}
+:root{--navy:#1f2933;--blue:#0f6e6e;--bg:#f7f8f8;--card:#fff;--text:#1c2533;--line:#d8e0ea}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
@@ -7,7 +7,7 @@ header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-conte
 nav a{margin-left:24px;color:var(--text);text-decoration:none}
 nav a:hover{color:var(--blue)}
 #menu{display:none;background:none;border:1px solid var(--line);padding:6px 12px;border-radius:4px;color:var(--text)}
-.hero{padding:110px 6%;color:#fff;background:linear-gradient(rgba(16,41,74,.88),rgba(16,41,74,.75)),url(home-bg.jpg) center/cover var(--navy)}
+.hero{padding:110px 6%;color:#fff;background:linear-gradient(rgba(31,41,51,.88),rgba(31,41,51,.75)),url(home-bg.jpg) center/cover var(--navy)}
 .hero h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;max-width:16ch}
 .hero p{margin:18px 0 28px;max-width:48ch}
 .btn{display:inline-block;margin:0 8px 8px 0;padding:12px 22px;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:4px;text-decoration:none;font:inherit;cursor:pointer}
@@ -32,9 +32,9 @@ footer{text-align:center;padding:28px;background:var(--navy);color:#fff}
 }
 
 /* Blueprint hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(rgba(16,41,74,.9),rgba(16,41,74,.8)),url(home-bg.jpg) center/cover var(--navy)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(rgba(31,41,51,.9),rgba(31,41,51,.8)),url(home-bg.jpg) center/cover var(--navy)}
 .hero>:not(.plan){position:relative}
-.plan{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:min(36%,420px);fill:none;stroke:#8fc3ff;stroke-width:2}
+.plan{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:min(36%,420px);fill:none;stroke:#8fd3cc;stroke-width:2}
 .plan path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 4s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 #lang{margin-left:auto;margin-right:12px;padding:6px 12px;background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;color:var(--text)}
