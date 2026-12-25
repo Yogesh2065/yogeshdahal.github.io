@@ -1,0 +1,55 @@
+:root{--navy:#1f2933;--blue:#0f6e6e;--bg:#f7f8f8;--card:#fff;--text:#1c2533;--line:#d8e0ea}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 6%;background:var(--card);border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:1.2rem;color:var(--navy);text-decoration:none}
+nav a{margin-left:24px;color:var(--text);text-decoration:none}
+nav a:hover{color:var(--blue)}
+#menu{display:none;background:none;border:1px solid var(--line);padding:6px 12px;border-radius:4px;color:var(--text)}
+.hero{padding:110px 6%;color:#fff;background:linear-gradient(rgba(31,41,51,.88),rgba(31,41,51,.75)),url(home-bg.jpg) center/cover var(--navy)}
+.hero h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;max-width:16ch}
+.hero p{margin:18px 0 28px;max-width:48ch}
+.btn{display:inline-block;margin:0 8px 8px 0;padding:12px 22px;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:4px;text-decoration:none;font:inherit;cursor:pointer}
+.btn.outline{background:transparent;border-color:#fff}
+main{max-width:1000px;margin:auto;padding:0 24px}
+section[id]:not(.hero){padding:56px 0;border-bottom:1px solid var(--line)}
+h2{color:var(--navy);margin-bottom:24px}
+dl{display:grid;grid-template-columns:110px 1fr;gap:12px}
+dt{font-weight:700;color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.grid>*{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--blue);padding:22px}
+form{display:grid;gap:14px;max-width:520px}
+input,textarea{display:block;width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit}
+form .btn{justify-self:start}
+footer{text-align:center;padding:28px;background:var(--navy);color:#fff}
+@media(max-width:640px){
+  #menu{display:block}
+  nav{display:none;width:100%}
+  nav.open{display:grid}
+  nav a{margin:0;padding:10px 0}
+  .hero{padding:72px 6%}
+}
+
+/* Blueprint hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(rgba(31,41,51,.9),rgba(31,41,51,.8)),url(home-bg.jpg) center/cover var(--navy)}
+.hero>:not(.plan){position:relative}
+.plan{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:min(36%,420px);fill:none;stroke:#8fd3cc;stroke-width:2}
+.plan path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+#lang{margin-left:auto;margin-right:12px;padding:6px 12px;background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;color:var(--text)}
+nav{margin-left:8px}
+@media(max-width:800px){.plan{opacity:.25;width:80%;right:-10%}}
+@media(prefers-reduced-motion:reduce){.plan path{animation:none;stroke-dashoffset:0}}
+
+/* Photos */
+.me{display:block;width:120px;height:120px;object-fit:cover;border-radius:50%;border:3px solid #fff;margin-bottom:20px}
+.japan{height:280px;margin-top:40px;background:url(japan-bg.jpg) center/cover var(--line);border-radius:6px}
+.shot{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}
+
+/* Faint blueprint grid behind the page */
+body{background:linear-gradient(rgba(15,110,110,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(15,110,110,.07) 1px,transparent 1px) 0 0/28px 28px,var(--bg)}
+
+/* CAD design gallery */
+summary{margin-top:12px;color:var(--blue);font-weight:700;cursor:pointer}
+details img{display:block;width:100%;margin-top:12px;border:1px solid var(--line)}
